@@ -24,6 +24,7 @@ flag to retain the adapter registration code.
 
 | Package version | CloudX adapter | Digital Turbine SDK |
 | --- | --- | --- |
+| `8040801.0.0` | `8.4.8.1` | `8.4.8` |
 | `8040800.0.0` | `8.4.8.0` | `8.4.8` |
 
 The package installs CloudX Core and Digital Turbine SDK as dependencies. Import

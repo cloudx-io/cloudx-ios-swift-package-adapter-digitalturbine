@@ -8,7 +8,7 @@
 @implementation CloudXDigitalTurbineAdapterObjCTests
 
 - (void)testAdapterIsLinkedAndRegistered {
-    XCTAssertEqualObjects(CLXDigitalTurbineAdapterVersion, @"8.4.8.0");
+    XCTAssertEqualObjects(CLXDigitalTurbineAdapterVersion, @"8.4.8.1");
     XCTAssertNotNil(NSClassFromString(@"CLXDigitalTurbineInitializer"));
 }
 

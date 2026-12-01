@@ -4,7 +4,7 @@ import XCTest
 
 final class CloudXDigitalTurbineAdapterSwiftTests: XCTestCase {
     func testAdapterIsLinkedAndRegistered() {
-        XCTAssertEqual(CLXDigitalTurbineAdapterVersion, "8.4.8.0")
+        XCTAssertEqual(CLXDigitalTurbineAdapterVersion, "8.4.8.1")
         XCTAssertNotNil(NSClassFromString("CLXDigitalTurbineInitializer"))
     }
 }
