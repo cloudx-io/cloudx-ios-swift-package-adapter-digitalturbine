@@ -38,6 +38,6 @@ jobs:
       - name: Verify artifact checksum
         run: |
           curl --fail --location --output /tmp/CloudXDigitalTurbineAdapter.xcframework.zip \
-            https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-digitalturbine/releases/download/binary/8050100.0.0/CloudXDigitalTurbineAdapter.xcframework.zip
+            https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-digitalturbine/releases/download/binary/8050101.0.0/CloudXDigitalTurbineAdapter.xcframework.zip
           test "$(swift package compute-checksum /tmp/CloudXDigitalTurbineAdapter.xcframework.zip)" = \
-            "88c63f5a64823fd1735c3166a857a98ac98b0edc6ed632b4ba59f23938c8040a"
+            "a3e84ff2498dccf029f8b6dba2b6d38a3a4a15070648b10691628aeb261cf70d"
