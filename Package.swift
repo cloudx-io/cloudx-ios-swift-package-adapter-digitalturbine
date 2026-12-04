@@ -26,8 +26,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CloudXDigitalTurbineAdapter",
-            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-digitalturbine/releases/download/binary/8050101.0.0/CloudXDigitalTurbineAdapter.xcframework.zip",
-            checksum: "a3e84ff2498dccf029f8b6dba2b6d38a3a4a15070648b10691628aeb261cf70d"
+            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-digitalturbine/releases/download/binary/8050102.0.0/CloudXDigitalTurbineAdapter.xcframework.zip",
+            checksum: "1a85ed67847e6c1a62033e63bb3b11aa54c0a648d72a52c274a6ca3e50f8a417"
         ),
         .target(
             name: "CloudXDigitalTurbineAdapterPackage",
