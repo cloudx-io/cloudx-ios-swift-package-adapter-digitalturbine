@@ -24,6 +24,7 @@ flag to retain the adapter registration code.
 
 | Package version | CloudX adapter | Digital Turbine SDK |
 | --- | --- | --- |
+| `8050102.0.0` | `8.5.1.2` | `8.5.1` |
 | `8050101.0.0` | `8.5.1.1` | `8.5.1` |
 | `8050100.0.0` | `8.5.1.0` | `8.5.1` |
 | `8041001.0.0` | `8.4.10.1` | `8.4.10` |
