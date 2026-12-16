@@ -20,14 +20,14 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/inner-active/DTExchangeSDK-iOS-SPM.git",
-            exact: "8.4.8"
+            exact: "8.4.7"
         ),
     ],
     targets: [
         .binaryTarget(
             name: "CloudXDigitalTurbineAdapter",
-            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-digitalturbine/releases/download/binary/8040801.0.0/CloudXDigitalTurbineAdapter.xcframework.zip",
-            checksum: "4d38fa2def661328bc56741e849d5c557946562fecfd7a04825fa7816c036661"
+            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-digitalturbine/releases/download/binary/8040701.0.0/CloudXDigitalTurbineAdapter.xcframework.zip",
+            checksum: "cd590863bacac294bccb10d0c6414a4e66bff495b2b958792be469f69701b320"
         ),
         .target(
             name: "CloudXDigitalTurbineAdapterPackage",
